@@ -34,22 +34,27 @@
 │  FALLBACK     :  tetep ae yang penting ngoding               │
 │  SIDE_QUESTS  :  Music • Games • Anime • Code                │
 │  THREAT_LVL   :  CRITICAL (when coffee == 0)                 │
-│  COMPANION    :  run there 🐤🐥 <img src="./assets/kyubey.gif" height="24" align="absmiddle" alt="Kyubey" />                        │
+│  COMPANION    :  run there 🐤🐥 <img src="./assets/kyubey.gif" height="24" align="absmiddle" alt="Kyubey" />                      │
 └──────────────────────────────────────────────────────────────┘
 </pre>
 
-[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=102)](https://github.com/ellerbrock/open-source-badge/)
+---
 
-## Skills
+### `02 // ARSENAL` — `$ ./load_modules.sh`
 
-- 👨‍💻 TypeScript, JavaScript, PHP, etc...
-- ⚙️ React
-- 👁️ CSS
-- 💽 MySQL, Mongo
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,go,py,rust,php,react,svelte,astro,remix,express,laravel,flask,mysql,mongodb,prisma&theme=dark&perline=8" alt="Tech Stack" />
+</p>
 
-* a lot more :D
+<p align="center">
+  <sub><code>[ + ] Hono • Elysia • C# • C++ • Dart • Shell • JWT • Mongoose</code></sub>
+</p>
 
-**I'm an Early 🐤**
+---
+
+### `03 // ACTIVITY LOG` — `$ tail -f /var/log/commits.log`
+
+> `[WARN]` Subject claims: **"I'm an Early 🐤"** — *telemetry strongly disagrees.*
 
 ```text
 [06:00 - 12:00]  MORNING    4 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.56 %

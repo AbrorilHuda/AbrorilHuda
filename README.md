@@ -38,23 +38,18 @@
 └──────────────────────────────────────────────────────────────┘
 </pre>
 
----
+[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=102)](https://github.com/ellerbrock/open-source-badge/)
 
-### `02 // ARSENAL` — `$ ./load_modules.sh`
+## Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,go,py,rust,php,react,svelte,astro,remix,express,laravel,flask,mysql,mongodb,prisma&theme=dark&perline=8" alt="Tech Stack" />
-</p>
+- 👨‍💻 TypeScript, JavaScript, PHP, etc...
+- ⚙️ React
+- 👁️ CSS
+- 💽 MySQL, Mongo
 
-<p align="center">
-  <sub><code>[ + ] Hono • Elysia • C# • C++ • Dart • Shell • JWT • Mongoose</code></sub>
-</p>
+* a lot more :D
 
----
-
-### `03 // ACTIVITY LOG` — `$ tail -f /var/log/commits.log`
-
-> `[WARN]` Subject claims: **"I'm an Early 🐤"** — *telemetry strongly disagrees.*
+**I'm an Early 🐤**
 
 ```text
 [06:00 - 12:00]  MORNING    4 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.56 %
